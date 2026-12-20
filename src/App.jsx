@@ -125,7 +125,7 @@ const socialShowcaseCards = [
   }
 ];
 
-// Ventures & Ecosystem Projects (10 Live Platforms with real banner screenshots)
+// Ventures & Ecosystem Projects (Live Platforms with real banner screenshots)
 const projects = [
   {
     id: 1,
@@ -220,30 +220,6 @@ const projects = [
     tags: ['EdTech', 'Language Courses', 'Skill Development', 'E-Learning']
   },
   {
-    id: 8,
-    title: 'Hello Desh',
-    tagline: 'National Media Network & Grassroots Portal',
-    category: 'Media & News',
-    description: 'A countrywide multimedia platform celebrating national heritage, grassroots development, local entrepreneurial stories, and socio-economic progress.',
-    link: 'https://hellodesh.com/',
-    domain: 'hellodesh.com',
-    image: '/hellodesh.webp',
-    icon: Building,
-    tags: ['National Portal', 'Grassroots Stories', 'Cultural Heritage', 'Publishing']
-  },
-  {
-    id: 9,
-    title: 'Hello Nabiganj',
-    tagline: 'Regional Diaspora Network & Community Hub',
-    category: 'Hyperlocal',
-    description: 'Uniting the passionate Nabiganj diaspora across the UK, Europe, and Middle East with regional developments, social welfare initiatives, and homeland projects.',
-    link: 'https://hellonabiganj.com/',
-    domain: 'hellonabiganj.com',
-    image: '/hellonabiganj.webp',
-    icon: Users,
-    tags: ['Regional Heritage', 'UK/EU Diaspora', 'Social Impact', 'Community Hub']
-  },
-  {
     id: 10,
     title: 'Hello Malaysia Bangla',
     tagline: 'Premier Expat Media & Community Portal in Malaysia',
@@ -316,7 +292,7 @@ const futureDestinations = [
     country: 'Saudi Arabia',
     flag: '🇸🇦',
     location: 'Mecca & Medina',
-    plannedDate: 'Upcoming 2026',
+    plannedDate: 'Upcoming 2027',
     focus: 'Pilgrimage & Expat Community',
     image: '/travel/future-saudi.webp'
   },
@@ -325,7 +301,7 @@ const futureDestinations = [
     country: 'Malaysia',
     flag: '🇲🇾',
     location: 'Kuala Lumpur & Langkawi',
-    plannedDate: 'Upcoming 2026',
+    plannedDate: 'Upcoming 2027',
     focus: 'Southeast Asia Hub',
     image: '/travel/future-malaysia.webp'
   },
@@ -343,7 +319,7 @@ const futureDestinations = [
     country: 'Qatar',
     flag: '🇶🇦',
     location: 'Doha Corniche',
-    plannedDate: 'Upcoming 2026',
+    plannedDate: 'Upcoming 2027',
     focus: 'Gulf Aviation Hub',
     image: '/travel/future-qatar.webp'
   }
@@ -403,13 +379,13 @@ const experiences = [
 ];
 
 const stats = [
-  { value: '10+', label: 'Live Digital Platforms', icon: Layers },
+  { value: '8', label: 'Live Digital Platforms', icon: Layers },
   { value: '1.5M+', label: 'Global Audience Reach', icon: Users },
   { value: '100%', label: 'Cloud & Containerized Systems', icon: Zap },
   { value: '7+ Years', label: 'Ecosystem Leadership', icon: Award }
 ];
 
-const filterCategories = ['All', 'Travel & Tech', 'Media & News', 'Services & Education', 'Hyperlocal'];
+const filterCategories = ['All', 'Travel & Tech', 'Media & News', 'Services & Education'];
 
 const fadeUpVariant = {
   hidden: { opacity: 0, y: 35 },
@@ -544,7 +520,7 @@ function App() {
 
               <div className="hero-buttons">
                 <a href="#ventures" className="btn btn-primary">
-                  Explore 10 Ventures <ArrowUpRight size={18} />
+                  Explore {projects.length} Ventures <ArrowUpRight size={18} />
                 </a>
                 <a href="#social" className="btn btn-secondary">
                   Social Spotlight
@@ -1000,7 +976,6 @@ function App() {
                 <div className="bento-footer-tags">
                   <span>Hello Probash</span>
                   <span>Hello Sheba</span>
-                  <span>Hello Desh</span>
                 </div>
               </motion.div>
               
@@ -1018,12 +993,12 @@ function App() {
               
               <motion.div className="bento-item large" variants={fadeUpVariant}>
                 <div className="bento-icon"><Users size={28} /></div>
-                <h3>Hyperlocal & E-Commerce Operations</h3>
-                <p>Bridging regional diaspora hubs (Nabiganj) and building cross-border ethnic retail e-commerce (Hello Probash Mart) alongside digital vocational academies (Hello Probash Academy).</p>
+                <h3>E-Commerce & Education Operations</h3>
+                <p>Building cross-border ethnic retail e-commerce (Hello Probash Mart) alongside digital vocational academies (Hello Probash Academy).</p>
                 <div className="bento-footer-tags">
                   <span>Hello Probash Mart</span>
                   <span>Hello Probash Academy</span>
-                  <span>Hyperlocal Networks</span>
+                  <span>Hello Carry</span>
                 </div>
               </motion.div>
             </motion.div>
@@ -1054,7 +1029,7 @@ function App() {
                     />
                     <div className="journey-portrait-badge">
                       <span className="portrait-year">2017 ➔ PRESENT</span>
-                      <span className="portrait-caption">From Oman construction worker to founder of 10+ digital ventures</span>
+                      <span className="portrait-caption">From Oman construction worker to founder of 8 digital ventures</span>
                     </div>
                   </div>
                 </div>
@@ -1138,7 +1113,7 @@ function App() {
           <span className="section-subtitle" style={{ color: 'var(--accent-highlight)' }}>GET IN TOUCH</span>
           <h2 className="text-gradient footer-headline">Let's Build & Partner</h2>
           <p className="footer-lead">
-            Whether exploring advertising across our 10 platforms, strategic partnerships, tech consulting, or global travel collaborations, I look forward to connecting.
+            Whether exploring advertising across our {projects.length} platforms, strategic partnerships, tech consulting, or global travel collaborations, I look forward to connecting.
           </p>
           
           {/* Social Channels in Footer */}

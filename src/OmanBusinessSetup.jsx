@@ -308,7 +308,7 @@ Please share the consultation and registration details. Thank you!`;
               <h2>Led by Musa Emon</h2>
               <p className="obs-founder-title">Managing Director • Hello Founders Business Solutions</p>
               <p className="obs-founder-bio">
-                Founder of 10+ digital and commercial ventures across Oman and the GCC. Musa Emon and the Hello Founders team provide transparent, hands-on guidance to help entrepreneurs and foreign investors establish compliant, thriving businesses in Oman without unnecessary middlemen or delays.
+                Founder of 8 digital and commercial ventures across Oman and the GCC. Musa Emon and the Hello Founders team provide transparent, hands-on guidance to help entrepreneurs and foreign investors establish compliant, thriving businesses in Oman without unnecessary middlemen or delays.
               </p>
               <a 
                 href={createWhatsAppUrl("Hello Musa Emon, I would like to speak directly with you regarding starting a business in Oman.")} 
