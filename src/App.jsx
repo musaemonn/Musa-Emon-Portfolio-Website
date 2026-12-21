@@ -562,12 +562,12 @@ function App() {
                 <span>Active Founder • {projects.length}+ Live Ventures</span>
               </div>
               <img 
-                src="/musa-profile.webp" 
+                src="/musa-journey.webp" 
                 alt="Musa Emon" 
                 className="hero-image"
                 fetchPriority="high"
                 decoding="async"
-                onError={(e) => { e.target.src = '/musa-profile.jpeg'; }}
+                onError={(e) => { e.target.src = '/musa-journey.png'; }}
               />
             </motion.div>
           </div>
@@ -1021,7 +1021,7 @@ function App() {
                 <div className="journey-story-media">
                   <div className="journey-portrait-frame">
                     <img 
-                      src="/musa-journey.webp" 
+                      src="/musa-profile.webp" 
                       alt="Musa Emon Journey" 
                       className="journey-portrait-img"
                       loading="lazy"

@@ -389,7 +389,7 @@ ul {
 .hero-image {
   width: 100%;
   border-radius: 20px;
-  aspect-ratio: 3/4;
+  aspect-ratio: 1/1;
   object-fit: cover;
   box-shadow: var(--shadow-xl);
   border: 4px solid white;
@@ -2151,7 +2151,7 @@ ul {
   height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
   display: block;
 }
 
