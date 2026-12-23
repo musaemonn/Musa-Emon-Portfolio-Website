@@ -534,7 +534,7 @@ function App() {
               </h1>
               
               <p>
-                I build and lead digital ventures across Media, Travel & Tourism, and Technology. Through my growing ecosystem of brands, I connect global expatriate communities, simplify travel services, and create digital solutions that empower people and businesses across borders.
+                I build digital brands in Media, Travel and Technology — connecting expatriate communities worldwide.
               </p>
 
               <div className="hero-buttons">
@@ -630,6 +630,9 @@ function App() {
                 <h2 className="social-main-title">
                   Connect with <span className="text-gradient">Musa Emon</span>
                 </h2>
+                <p className="social-reach-line">
+                  <span className="reach-dot" /> 775K+ followers across 4 platforms
+                </p>
               </div>
               <div className="social-scroll-hint">
                 <span>Scroll or swipe to explore</span>
