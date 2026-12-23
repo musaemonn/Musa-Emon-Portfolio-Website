@@ -2496,8 +2496,7 @@ html, body {
   .hero-buttons .btn { padding: 0.7rem 1.2rem; font-size: 0.92rem; }
 }
 @media (max-width: 768px) {
-  .hero-image-wrapper { order: -1; max-width: 78%; margin: 0.4rem auto 0.6rem; }
-  .hero-image-wrapper::before { inset: -10px; }
+  .hero-image-wrapper { order: -1; max-width: 78%; margin: 1.2rem auto 1.4rem; }
   .hero-image-badge { font-size: 0.7rem; }
 }
 @media (max-width: 768px) {
