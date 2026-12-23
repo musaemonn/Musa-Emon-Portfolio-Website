@@ -539,32 +539,9 @@ function App() {
                 <a href="#ventures" className="btn btn-primary">
                   Explore {projects.length} Ventures <ArrowUpRight size={18} />
                 </a>
-                <a href="#social" className="btn btn-secondary">
-                  Social Spotlight
+                <a href="#contact" className="btn btn-secondary">
+                  Contact Me <Mail size={18} />
                 </a>
-              </div>
-
-              {/* Social Channels Pill Bar */}
-              <div className="hero-social-bar">
-                <span className="hero-social-label">Follow & Connect:</span>
-                <div className="hero-social-pills">
-                  {socialLinks.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <a 
-                        key={item.name} 
-                        href={item.url} 
-                        target="_blank" 
-                        rel="noopener noreferrer" 
-                        className={`hero-social-pill ${item.colorClass}`}
-                        title={item.name}
-                      >
-                        <Icon size={16} />
-                        <span>{item.name}</span>
-                      </a>
-                    );
-                  })}
-                </div>
               </div>
             </motion.div>
             
