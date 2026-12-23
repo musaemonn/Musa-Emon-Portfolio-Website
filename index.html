@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     
     <!-- Primary Meta Tags -->
     <title>Musa Emon | Serial Entrepreneur &amp; Founder of MusaFly, Hello Probash</title>
@@ -108,5 +108,11 @@
       </noscript>
     </div>
     <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <script>
+    document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+    document.addEventListener('touchmove', function (e) { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+    var lastTouch = 0;
+    document.addEventListener('touchend', function (e) { var now = Date.now(); if (now - lastTouch <= 300) e.preventDefault(); lastTouch = now; }, { passive: false });
+  </script>
+</body>
 </html>

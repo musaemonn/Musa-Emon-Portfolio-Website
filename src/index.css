@@ -2470,3 +2470,11 @@ ul {
 @media (max-width: 899px) {
   .social-cards-track { scroll-padding-left: 1.25rem; }
 }
+
+/* Lock page: no sideways wobble, no pinch/double-tap zoom */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+  touch-action: pan-x pan-y;
+}
