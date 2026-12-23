@@ -230,6 +230,18 @@ const projects = [
     image: '/hellomalaysiabangla.webp',
     icon: Radio,
     tags: ['Southeast Asia', 'Malaysia Expat', 'Diaspora News', 'Community Voice']
+  },
+  {
+    id: 11,
+    title: 'Hello Founders',
+    tagline: 'Oman Company Setup & Business Licensing',
+    category: 'Services & Education',
+    description: 'A company formation service helping expatriates open their own 100% foreign-owned SPC or LLC in Oman — commercial registration, licensing and government approvals, with an online client portal to track every step.',
+    link: 'https://hellofoundershq.com/',
+    domain: 'hellofoundershq.com',
+    image: '/hellofounders.webp',
+    icon: Building2,
+    tags: ['Company Setup', 'Oman Business', '100% Ownership', 'Client Portal']
   }
 ];
 
@@ -375,11 +387,18 @@ const experiences = [
     title: 'Founder',
     company: 'Booking Sylhet (bookingsylhet.com)',
     description: 'Dedicated regional travel, resort reservation, and domestic tourism guide portal celebrating the natural beauty of greater Sylhet.'
+  },
+  {
+    id: 8,
+    date: '2026',
+    title: 'Founder',
+    company: 'Hello Founders (hellofoundershq.com)',
+    description: 'Launched an Oman company formation and business licensing service that helps expatriates open 100% foreign-owned companies remotely, with an online client portal.'
   }
 ];
 
 const stats = [
-  { value: '8', label: 'Live Digital Platforms', icon: Layers },
+  { value: String(projects.length), label: 'Live Digital Platforms', icon: Layers },
   { value: '1.5M+', label: 'Global Audience Reach', icon: Users },
   { value: '100%', label: 'Cloud & Containerized Systems', icon: Zap },
   { value: '7+ Years', label: 'Ecosystem Leadership', icon: Award }
@@ -1029,7 +1048,7 @@ function App() {
                     />
                     <div className="journey-portrait-badge">
                       <span className="portrait-year">2017 ➔ PRESENT</span>
-                      <span className="portrait-caption">From Oman construction worker to founder of 8 digital ventures</span>
+                      <span className="portrait-caption">From Oman construction worker to founder of {projects.length} digital ventures</span>
                     </div>
                   </div>
                 </div>
