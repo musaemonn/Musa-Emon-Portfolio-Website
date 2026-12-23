@@ -188,7 +188,7 @@ const projects = [
     description: 'A specialized expatriate courier and baggage logistics mobile app facilitating cross-border parcel delivery, passenger excess baggage coordination, and doorstep deliveries between the GCC and Bangladesh.',
     link: 'https://hellocarry.com/',
     domain: 'hellocarry.com',
-    image: '/hellocarry.webp',
+    image: '/hellocarry-site.webp',
     icon: Package,
     tags: ['Courier Service', 'Luggage Courier', 'Expat Logistics', 'Parcel Delivery'],
     featured: true
@@ -201,7 +201,7 @@ const projects = [
     description: 'A specialized international e-commerce marketplace delivering authentic homeland foods, ethnic groceries, and daily consumer essentials directly to diaspora doorsteps.',
     link: 'https://probashmart.com/',
     domain: 'probashmart.com',
-    image: '/probashmart-banner.webp',
+    image: '/probashmart-site.webp',
     icon: ShoppingBag,
     tags: ['E-Commerce', 'Online Grocery', 'Retail Logistics', 'B2C']
   },
