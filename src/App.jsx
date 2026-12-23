@@ -186,13 +186,11 @@ const projects = [
     tagline: 'Expat Luggage & Cross-Border Parcel Courier App',
     category: 'Travel & Tech',
     description: 'A specialized expatriate courier and baggage logistics mobile app facilitating cross-border parcel delivery, passenger excess baggage coordination, and doorstep deliveries between the GCC and Bangladesh.',
-    link: '#',
-    domain: 'hellocarry.app',
+    link: 'https://hellocarry.com/',
+    domain: 'hellocarry.com',
     image: '/hellocarry.webp',
     icon: Package,
-    tags: ['Courier Mobile App', 'Luggage Courier', 'Expat Logistics', 'In Development'],
-    isApp: true,
-    appStatus: 'App in Development',
+    tags: ['Courier Service', 'Luggage Courier', 'Expat Logistics', 'Parcel Delivery'],
     featured: true
   },
   {
