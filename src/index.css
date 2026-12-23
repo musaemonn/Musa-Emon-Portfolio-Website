@@ -2478,3 +2478,20 @@ html, body {
   overscroll-behavior-x: none;
   touch-action: pan-x pan-y;
 }
+
+/* Mobile hero: tighter spacing so the photo shows on first screen */
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    align-items: flex-start;
+    padding-top: 5.6rem;
+    padding-bottom: 2rem;
+  }
+  .hero-content { gap: 1.25rem; }
+  .hero-badge-wrap { margin-bottom: 0.6rem; }
+  .hero-badge { padding: 0.35rem 0.85rem; font-size: 0.72rem; }
+  .hero-text h1 { margin-bottom: 0.6rem; }
+  .hero-text p { margin-bottom: 1rem; }
+  .hero-buttons { gap: 0.6rem; margin-bottom: 0.5rem; }
+  .hero-buttons .btn { padding: 0.7rem 1.2rem; font-size: 0.92rem; }
+}
