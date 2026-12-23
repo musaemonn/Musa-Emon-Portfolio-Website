@@ -649,42 +649,17 @@ function App() {
                     href={card.url}
                     target={card.url.startsWith('http') ? "_blank" : "_self"}
                     rel="noopener noreferrer"
-                    className={`social-showcase-card ${card.theme}`}
+                    className={`sc2-card sc2-${card.id}`}
                   >
-                    {/* Background image & gradient overlay */}
-                    <div className="social-card-bg">
-                      <img src={card.image} alt={card.handle} className="social-card-img" loading="lazy" decoding="async" />
-                      <div className="social-card-overlay"></div>
-                      <div className="social-card-platform-glow"></div>
-                    </div>
-
-                    {/* Card Content Overlay */}
-                    <div className="social-card-inner">
-                      <div className="social-card-top">
-                        <div className="platform-badge">
-                          <Icon size={14} />
-                          <span>{card.platform}</span>
-                        </div>
-                        <span className="status-dot-pill" title="Verified Active">
-                          <span className="status-dot"></span>
-                        </span>
-                      </div>
-
-                      <div className="social-card-middle">
-                        <div className="social-card-handle">{card.handle}</div>
-                        <div className="social-card-tag">{card.tag}</div>
-                        <div className="social-stat-badge">
-                          <span className="stat-primary">{card.metrics}</span>
-                          <span className="stat-secondary">{card.subMetrics}</span>
-                        </div>
-                      </div>
-
-                      <div className="social-card-bottom">
-                        <div className="social-card-action">
-                          <span>{card.actionText}</span>
-                          <ArrowUpRight size={13} className="action-arrow" />
-                        </div>
-                      </div>
+                    <span className="sc2-logo" aria-hidden="true"><Icon size={18} /></span>
+                    <img src="/musa-avatar.webp" alt={card.handle} className="sc2-photo" loading="lazy" decoding="async" />
+                    <div className="sc2-handle">{card.handle}</div>
+                    <div className="sc2-tag">{card.tag}</div>
+                    <div className="sc2-num">{card.metrics.split(' ')[0]}</div>
+                    <div className="sc2-label">{card.metrics.split(' ').slice(1).join(' ')} · {card.subMetrics}</div>
+                    <div className="sc2-btn">
+                      <span>{card.actionText}</span>
+                      <ArrowUpRight size={14} />
                     </div>
                   </a>
                 );
